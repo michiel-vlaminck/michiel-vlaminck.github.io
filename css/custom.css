@@ -1,0 +1,49 @@
+/* Section titles styled like the page title (hugo-coder header h1) */
+.content article h1.section-title {
+  font-size: 4.2rem;
+  line-height: 4.6rem;
+  margin-top: 4.8rem;
+  margin-bottom: 3.2rem;
+}
+.content article header + h1.section-title {
+  margin-top: 0;
+}
+@media only screen and (max-width: 768px) {
+  .content article h1.section-title {
+    font-size: 4.0rem;
+    line-height: 4.4rem;
+  }
+}
+
+/* Project period shown under each project title */
+.project-period {
+  color: #999;
+  font-size: 1.6rem;
+  margin: -0.8rem 0 1.0rem 0;
+}
+
+/* Projects list: small thumbnail left, text right */
+.list ul { padding-left: 0; }
+.list li.project-row {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 2.4rem;
+  align-items: start;
+  padding: 2.0rem 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+.project-thumb img {
+  width: 200px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+.project-body h3 { margin: 0; }
+.project-body p { margin: 0 0 0.8rem 0; font-size: 1.7rem; }
+.project-body .project-period { margin: 0.4rem 0 0.8rem 0; }
+@media only screen and (max-width: 768px) {
+  .list li.project-row { grid-template-columns: 1fr; gap: 1.2rem; }
+  .project-thumb img { width: 100%; height: 180px; }
+}

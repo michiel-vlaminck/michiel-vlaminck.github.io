@@ -17,6 +17,17 @@
     </item>
     
     <item>
+      <title>Floodify</title>
+      <link>https://michiel-vlaminck.github.io/projects/floodify/</link>
+      <pubDate>Sun, 01 Sep 2024 00:00:00 +0100</pubDate>
+      
+      <guid>https://michiel-vlaminck.github.io/projects/floodify/</guid>
+      <description>Flash floods are becoming more frequent due to climate change, and their impact is greatest in urban areas. Floodify is an imec.icon research project funded by imec and Agentschap Innoveren &amp;amp; Ondernemen (VLAIO) that aims to improve flash flood prediction, impact estimation and urban planning through real-time data integration.
+The project builds a data-driven system around three research lines:
+ A flash flood data space, where stakeholders can securely share sensor data, drone imagery, social media reports and satellite observations in near real-time.</description>
+    </item>
+    
+    <item>
       <title>Vision2Reuse</title>
       <link>https://michiel-vlaminck.github.io/projects/vision2reuse/</link>
       <pubDate>Thu, 19 May 2022 21:33:26 +0200</pubDate>
