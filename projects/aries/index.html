@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Language" content="en">
+
+    <meta name="author" content="Michiel Vlaminck">
+    <meta name="description" content="ARIES (Advanced Resolution and Intelligence for Explosive Sensing) is a Defence-related Research Action (DEFRA) project that develops a lightweight, mobile surface-mine detection system combining hyperspectral, thermal, polarization and magnetometer sensors with AI-based sensor fusion.">
+    <meta name="keywords" content="blog,developer,personal">
+
+    
+
+    <meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="ARIES"/>
+<meta name="twitter:description" content="ARIES (Advanced Resolution and Intelligence for Explosive Sensing) is a Defence-related Research Action (DEFRA) project that develops a lightweight, mobile surface-mine detection system combining hyperspectral, thermal, polarization and magnetometer sensors with AI-based sensor fusion."/>
+
+    <meta property="og:title" content="ARIES" />
+<meta property="og:description" content="ARIES (Advanced Resolution and Intelligence for Explosive Sensing) is a Defence-related Research Action (DEFRA) project that develops a lightweight, mobile surface-mine detection system combining hyperspectral, thermal, polarization and magnetometer sensors with AI-based sensor fusion." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://michiel-vlaminck.github.io/projects/aries/" /><meta property="article:section" content="projects" />
+<meta property="article:published_time" content="2025-12-01T00:00:00&#43;01:00" />
+<meta property="article:modified_time" content="2025-12-01T00:00:00&#43;01:00" />
+
+
+
+    
+      <base href="https://michiel-vlaminck.github.io/projects/aries/">
+    
+    <title>
+  ARIES · Michiel Vlaminck
+</title>
+
+    
+      <link rel="canonical" href="https://michiel-vlaminck.github.io/projects/aries/">
+    
+
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather:300,700%7CSource+Code+Pro:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha256-l85OmPOjvil/SOvVt3HnSSjzF1TUMyT9eV0c2BzEGzU=" crossorigin="anonymous" />
+
+    
+      
+      
+      <link rel="stylesheet" href="/css/coder.min.3219ef62ae52679b7a9c19043171c3cd9f523628c2a65f3ef247ee18836bc90b.css" integrity="sha256-MhnvYq5SZ5t6nBkEMXHDzZ9SNijCpl8&#43;8kfuGINryQs=" crossorigin="anonymous" media="screen" />
+    
+
+    
+
+    
+
+    
+      <link rel="stylesheet" href="/css/custom.css" />
+    
+
+    
+
+    <link rel="icon" type="image/png" href="https://michiel-vlaminck.github.io/img/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="https://michiel-vlaminck.github.io/img/favicon-16x16.png" sizes="16x16">
+
+    <meta name="generator" content="Hugo 0.81.0" />
+  </head>
+
+  
+  
+  <body class="colorscheme-light"
+        onload=""
+  >
+    <main class="wrapper">
+      <nav class="navigation">
+  <section class="container">
+    <a class="navigation-title" href="/">
+      Michiel Vlaminck
+    </a>
+    
+    <input type="checkbox" id="menu-toggle" />
+    <label class="menu-button float-right" for="menu-toggle"><i class="fas fa-bars"></i></label>
+    <ul class="navigation-list">
+      
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/about/">About</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/projects/">Projects</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/publications/">Publications</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/teaching/">Teaching</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/theses/">Theses</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/contact/">Contact me</a>
+          </li>
+        
+      
+      
+    </ul>
+    
+  </section>
+</nav>
+
+
+      <div class="content">
+        
+  <section class="container post">
+    <article>
+      <header>
+        <div class="post-title">
+          <h1 class="title">ARIES</h1>
+        </div>
+        <div class="post-meta">
+          <div class="date">
+            <span class="posted-on">
+              <i class="fas fa-calendar"></i>
+              <time datetime='2025-12-01T00:00:00&#43;01:00'>
+                December 1, 2025
+              </time>
+            </span>
+            <span class="reading-time">
+              <i class="fas fa-clock"></i>
+              2-minute read
+            </span>
+          </div>
+          
+          
+        </div>
+      </header>
+
+      <div>
+        
+        <p><strong>ARIES</strong> (Advanced Resolution and Intelligence for Explosive Sensing) is a project within the Defence-related Research Action (DEFRA) programme. The aim is to build an adaptable and mobile <strong>surface-mine detection system</strong> weighing less than 5 kg, with high detection performance and few false alarms. By deploying it remotely on drones, ground vehicles or carried by a soldier, the system should make demining safer and more efficient.</p>
+<p>The system combines passive visual and geophysical sensors, namely <strong>hyperspectral imaging, thermal infrared, polarization imaging and magnetometry</strong>, with <strong>AI-based sensor fusion</strong>. The project consists of four main steps:</p>
+<ol>
+<li><strong>Data acquisition</strong>, starting with a small dataset to prototype the fusion and detection algorithms, followed by a larger dataset to optimise performance.</li>
+<li><strong>Sensor fusion</strong>, refining the fusion algorithm and compressing and accelerating it on GPU for mobile deployment, targeting a detection latency of about 100 ms.</li>
+<li><strong>Validation and benchmarking</strong> on the acquired datasets and in field trials.</li>
+<li><strong>Optical filter design</strong>, optimising the wavelengths of the hyperspectral camera to reduce weight and cost.</li>
+</ol>
+<p>The sensors are integrated in a modular rig that can be carried by a soldier, mounted on a drone or attached to a rover, and that keeps performing when some sensors fail or are ineffective.</p>
+<p>The project is coordinated by imec, with the Royal Military Academy (4D Perception Lab), FLIR Systems Trading Belgium and Ghent University (Department of Environment) as partners.</p>
+<p>More information can be found on the <a href="https://ipi.ugent.be/projects/2026_aries/">project website</a> and in the <a href="https://www.belspo.be/belspo/defra/projects/ARIES/ARIES_TechnicalFiche_en.pdf">technical fiche</a>.</p>
+
+      </div>
+
+
+      <footer>
+        
+
+
+        
+        
+        
+      </footer>
+    </article>
+
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script type="text/javascript" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/startup.js" id="MathJax-script"></script>
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [
+          ['$', '$'], ['\\(', '\\)']
+        ],
+        processEscapes: true,
+        processEnvironments: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      }
+    };
+  </script>
+  </section>
+
+      </div>
+
+      
+  <footer class="footer">
+    <section class="container">
+      
+        <p>Computer science engineer & PhD in 3D computer vision with a strong interest in artificial intelligence, autonomous systems and drones.</p>
+      
+      
+        ©
+        
+          2020 -
+        
+        2026
+         Michiel Vlaminck 
+      
+      
+      
+    </section>
+  </footer>
+
+    </main>
+
+    
+
+    
+
+    
+
+  </body>
+
+</html>

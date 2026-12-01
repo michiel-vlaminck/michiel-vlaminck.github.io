@@ -6,14 +6,33 @@
     <description>Recent content on Michiel Vlaminck</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 21 Nov 2025 14:43:12 +0100</lastBuildDate><atom:link href="https://michiel-vlaminck.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 01 Dec 2025 00:00:00 +0100</lastBuildDate><atom:link href="https://michiel-vlaminck.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ARIES</title>
+      <link>https://michiel-vlaminck.github.io/projects/aries/</link>
+      <pubDate>Mon, 01 Dec 2025 00:00:00 +0100</pubDate>
+      
+      <guid>https://michiel-vlaminck.github.io/projects/aries/</guid>
+      <description>ARIES (Advanced Resolution and Intelligence for Explosive Sensing) is a project within the Defence-related Research Action (DEFRA) programme. The aim is to build an adaptable and mobile surface-mine detection system weighing less than 5 kg, with high detection performance and few false alarms. By deploying it remotely on drones, ground vehicles or carried by a soldier, the system should make demining safer and more efficient.
+The system combines passive visual and geophysical sensors, namely hyperspectral imaging, thermal infrared, polarization imaging and magnetometry, with AI-based sensor fusion.</description>
+    </item>
+    
     <item>
       <title>AIDA</title>
       <link>https://michiel-vlaminck.github.io/projects/aida/</link>
       <pubDate>Fri, 21 Nov 2025 14:43:12 +0100</pubDate>
       
       <guid>https://michiel-vlaminck.github.io/projects/aida/</guid>
-      <description>AIDA&amp;rsquo;s main goal is to use data capture and data analysis to support and better manage construction site processes. The goal is to achieve a data-driven approach that allows for dashboarding, analysis, and process improvement.</description>
+      <description>The main goal of the AIDA project (AI and data driven construction site monitoring) is to apply reality capture and data analysis to support and better manage construction site processes. The goal is to achieve a data-driven approach that allows for dashboarding, analysis, and process improvement.</description>
+    </item>
+    
+    <item>
+      <title>TaMaCare</title>
+      <link>https://michiel-vlaminck.github.io/projects/tamacare/</link>
+      <pubDate>Sun, 01 Dec 2024 00:00:00 +0100</pubDate>
+      
+      <guid>https://michiel-vlaminck.github.io/projects/tamacare/</guid>
+      <description>TaMaCare (Tactical Environmental Mapping for Battlefield Casualty Care) is a project within the Defence-related Research Action (DEFRA) programme. The project builds a real-time digital twin of the frontline that helps medics locate and prioritise injured soldiers, monitor their vital signs and identify structures or dangers in their surroundings. It targets situations where immediate evacuation is not possible, aiming to shorten response times and reduce the exposure of medics to threats.</description>
     </item>
     
     <item>

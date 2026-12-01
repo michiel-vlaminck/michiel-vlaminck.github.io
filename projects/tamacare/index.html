@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Language" content="en">
+
+    <meta name="author" content="Michiel Vlaminck">
+    <meta name="description" content="TaMaCare (Tactical Environmental Mapping for Battlefield Casualty Care) is a Defence-related Research Action (DEFRA) project that builds a real-time digital twin of the frontline to help medics locate and prioritise injured soldiers, monitor their vital signs and detect nearby threats.">
+    <meta name="keywords" content="blog,developer,personal">
+
+    
+
+    <meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="TaMaCare"/>
+<meta name="twitter:description" content="TaMaCare (Tactical Environmental Mapping for Battlefield Casualty Care) is a Defence-related Research Action (DEFRA) project that builds a real-time digital twin of the frontline to help medics locate and prioritise injured soldiers, monitor their vital signs and detect nearby threats."/>
+
+    <meta property="og:title" content="TaMaCare" />
+<meta property="og:description" content="TaMaCare (Tactical Environmental Mapping for Battlefield Casualty Care) is a Defence-related Research Action (DEFRA) project that builds a real-time digital twin of the frontline to help medics locate and prioritise injured soldiers, monitor their vital signs and detect nearby threats." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://michiel-vlaminck.github.io/projects/tamacare/" /><meta property="article:section" content="projects" />
+<meta property="article:published_time" content="2024-12-01T00:00:00&#43;01:00" />
+<meta property="article:modified_time" content="2024-12-01T00:00:00&#43;01:00" />
+
+
+
+    
+      <base href="https://michiel-vlaminck.github.io/projects/tamacare/">
+    
+    <title>
+  TaMaCare · Michiel Vlaminck
+</title>
+
+    
+      <link rel="canonical" href="https://michiel-vlaminck.github.io/projects/tamacare/">
+    
+
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700%7CMerriweather:300,700%7CSource+Code+Pro:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.0/css/all.css" integrity="sha384-Bfad6CLCknfcloXFOyFnlgtENryhrpZCe29RTifKEixXQZ38WheV+i/6YWSzkz3V" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha256-l85OmPOjvil/SOvVt3HnSSjzF1TUMyT9eV0c2BzEGzU=" crossorigin="anonymous" />
+
+    
+      
+      
+      <link rel="stylesheet" href="/css/coder.min.3219ef62ae52679b7a9c19043171c3cd9f523628c2a65f3ef247ee18836bc90b.css" integrity="sha256-MhnvYq5SZ5t6nBkEMXHDzZ9SNijCpl8&#43;8kfuGINryQs=" crossorigin="anonymous" media="screen" />
+    
+
+    
+
+    
+
+    
+      <link rel="stylesheet" href="/css/custom.css" />
+    
+
+    
+
+    <link rel="icon" type="image/png" href="https://michiel-vlaminck.github.io/img/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="https://michiel-vlaminck.github.io/img/favicon-16x16.png" sizes="16x16">
+
+    <meta name="generator" content="Hugo 0.81.0" />
+  </head>
+
+  
+  
+  <body class="colorscheme-light"
+        onload=""
+  >
+    <main class="wrapper">
+      <nav class="navigation">
+  <section class="container">
+    <a class="navigation-title" href="/">
+      Michiel Vlaminck
+    </a>
+    
+    <input type="checkbox" id="menu-toggle" />
+    <label class="menu-button float-right" for="menu-toggle"><i class="fas fa-bars"></i></label>
+    <ul class="navigation-list">
+      
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/about/">About</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/projects/">Projects</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/publications/">Publications</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/teaching/">Teaching</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/theses/">Theses</a>
+          </li>
+        
+          <li class="navigation-item">
+            <a class="navigation-link" href="https://michiel-vlaminck.github.io/contact/">Contact me</a>
+          </li>
+        
+      
+      
+    </ul>
+    
+  </section>
+</nav>
+
+
+      <div class="content">
+        
+  <section class="container post">
+    <article>
+      <header>
+        <div class="post-title">
+          <h1 class="title">TaMaCare</h1>
+        </div>
+        <div class="post-meta">
+          <div class="date">
+            <span class="posted-on">
+              <i class="fas fa-calendar"></i>
+              <time datetime='2024-12-01T00:00:00&#43;01:00'>
+                December 1, 2024
+              </time>
+            </span>
+            <span class="reading-time">
+              <i class="fas fa-clock"></i>
+              2-minute read
+            </span>
+          </div>
+          
+          
+        </div>
+      </header>
+
+      <div>
+        
+        <p><strong>TaMaCare</strong> (Tactical Environmental Mapping for Battlefield Casualty Care) is a project within the Defence-related Research Action (DEFRA) programme. The project builds a <strong>real-time digital twin of the frontline</strong> that helps medics locate and prioritise injured soldiers, monitor their vital signs and identify structures or dangers in their surroundings. It targets situations where immediate evacuation is not possible, aiming to shorten response times and reduce the exposure of medics to threats.</p>
+<p>The project follows a modular approach with three subsystems:</p>
+<ol>
+<li><strong>3D mapping</strong> of the environment using visible and infrared (near, shortwave and longwave) cameras, enabling operation by day and by night.</li>
+<li><strong>Casualty and threat detection</strong>, finding injured soldiers and explosive devices using visible-infrared cameras.</li>
+<li><strong>Real-time localisation and health monitoring</strong>, using a network of UWB anchors and tags to track casualties and monitor vital signs.</li>
+</ol>
+<p>The subsystems are first integrated on a portable rig and later on a ground rover, with integration tests at partner sites including the Belgian Defence training compound in Marche-en-Famenne.</p>
+<p>The consortium consists of the Royal Military Academy (3D Perception Lab, coordinator), the IPI research group of Ghent University and imec, and Pozyx, a Belgian SME specialised in UWB localisation. Our group contributes its expertise in image processing, computer vision and positioning systems.</p>
+<p>More information can be found on the <a href="https://3dlab.rma.ac.be/research/projects/tamacare/">project website</a> and in the <a href="https://www.belspo.be/belspo/defra/projects/TaMaCare/TaMaCare-technical%20fiche_EN.pdf">technical fiche</a>.</p>
+
+      </div>
+
+
+      <footer>
+        
+
+
+        
+        
+        
+      </footer>
+    </article>
+
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script type="text/javascript" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/startup.js" id="MathJax-script"></script>
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [
+          ['$', '$'], ['\\(', '\\)']
+        ],
+        processEscapes: true,
+        processEnvironments: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      }
+    };
+  </script>
+  </section>
+
+      </div>
+
+      
+  <footer class="footer">
+    <section class="container">
+      
+        <p>Computer science engineer & PhD in 3D computer vision with a strong interest in artificial intelligence, autonomous systems and drones.</p>
+      
+      
+        ©
+        
+          2020 -
+        
+        2026
+         Michiel Vlaminck 
+      
+      
+      
+    </section>
+  </footer>
+
+    </main>
+
+    
+
+    
+
+    
+
+  </body>
+
+</html>
